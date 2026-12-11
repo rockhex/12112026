@@ -1,1 +1,39 @@
-<resources><string name="app_name">Robot Operations Monitor</string></resources>
+<resources>
+    <string name="app_name">Robot Operations Monitor</string>
+    <string name="subtitle">DAI · Final práctico</string>
+
+    <string name="operator_title">Operador</string>
+    <string name="operator_query">Consultar operador</string>
+    <string name="operator_idle">Sin consulta</string>
+    <string name="operator_loading">Consultando operador...</string>
+    <string name="operator_error">No se pudo consultar el operador.</string>
+    <string name="origin_public">HTTPS público</string>
+    <string name="origin_mock">Mock local</string>
+    <string name="operator_result">%1$s: %2$s (%3$s)</string>
+
+    <string name="search_label">Buscar por nombre o ID</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_critical">Críticos</string>
+    <string name="refresh">Actualizar</string>
+    <string name="robots_count">Robots: %1$d</string>
+
+    <string name="fleet_initial_loading">Cargando flota inicial…</string>
+    <string name="fleet_empty">Consulta exitosa: la flota está vacía.</string>
+    <string name="fleet_error_no_data">No se pudo obtener la flota y no hay datos almacenados.</string>
+    <string name="fleet_error_with_data">Error de comunicación. Se muestran los últimos datos válidos almacenados.</string>
+    <string name="fleet_no_match">Ningún robot coincide con el filtro.</string>
+
+    <string name="sector">Sector: %1$s</string>
+    <string name="battery_status">Batería: %1$d%% · Estado: %2$s</string>
+    <string name="telemetry_age">Antigüedad de telemetría: %1$d s</string>
+    <string name="request_operation">Solicitar operación</string>
+
+    <string name="denial_not_idle">No disponible: estado %1$s (se requiere IDLE).</string>
+    <string name="denial_low_battery">No disponible: batería inferior al 20%%.</string>
+    <string name="denial_stale">No disponible: telemetría de más de 30 s.</string>
+
+    <string name="request_in_progress">Solicitud en curso…</string>
+    <string name="request_accepted">Aceptada: %1$s. La aceptación no confirma ejecución física.</string>
+    <string name="request_rejected">Rechazada explícitamente: %1$s</string>
+    <string name="request_unknown">Resultado desconocido: no hubo respuesta. Verificar antes de reintentar.</string>
+</resources>

@@ -10,7 +10,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 import java.util.concurrent.TimeUnit
 
 class ApiClient(private val settings: MockSettings) {
-    val mock = MockHttpInterceptor(settings::read)
+    private val mock = MockHttpInterceptor(settings::read)
 
     suspend fun operatorSource() = withContext(Dispatchers.IO) { settings.read().operatorSource }
 
